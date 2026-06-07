@@ -1,0 +1,148 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  flex: 1;
+  background: var(--sidebar-bg);
+  color: #fff;
+  padding: 48px 40px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  top: -80px;
+  left: -60px;
+}
+
+.sidebar::after {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  bottom: -40px;
+  right: -30px;
+}
+
+.sidebar-content {
+  position: relative;
+  z-index: 1;
+  max-width: 380px;
+}
+
+.logo {
+  display: inline-block;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 32px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+}
+
+.sidebar h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+.sidebar p {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.85;
+  margin: 0 0 28px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.features li::before {
+  content: '●';
+  font-size: 0.5rem;
+  color: var(--accent-light);
+}
+
+.main {
+  flex: 1.2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 32px;
+  background: var(--bg);
+}
+
+.form-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: var(--shadow);
+}
+
+.form-header {
+  margin-bottom: 28px;
+}
+
+.form-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.form-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    padding: 32px 24px;
+  }
+
+  .sidebar h1 {
+    font-size: 1.5rem;
+  }
+
+  .main {
+    padding: 24px 20px 40px;
+  }
+
+  .form-card {
+    padding: 28px 22px;
+    box-shadow: none;
+    border: 1px solid var(--border);
+  }
+}

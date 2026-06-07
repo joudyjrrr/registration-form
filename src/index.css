@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --sidebar-bg: #1e3a5f;
+  --text-primary: #1a2332;
+  --text-secondary: #5a6578;
+  --text-muted: #9aa3b2;
+  --border: #d8dde6;
+  --input-bg: #fafbfc;
+  --accent: #2b6cb0;
+  --accent-hover: #245a94;
+  --accent-light: #63b3ed;
+  --accent-glow: rgba(43, 108, 176, 0.18);
+  --error: #dc3545;
+  --success: #28a745;
+  --success-bg: rgba(40, 167, 69, 0.12);
+  --shadow: 0 4px 24px rgba(30, 58, 95, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
